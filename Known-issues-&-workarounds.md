@@ -1,5 +1,3 @@
-# Known issues and workarounds
-
 #### Windows 7-10:
 There is a known issue with "odd" mouse behaviour (mouse cursor is jumping over the Windows desktop) 
 when the PM device is being connected via FT232 adapter under Windows operating system.
