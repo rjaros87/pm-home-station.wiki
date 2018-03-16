@@ -21,5 +21,8 @@
 * To activate run the executable with --headless parameter
 * Autostarts measurements using configuration file (~/.pmhomestationconfig or USER_HOME/pmhomestation.properties for Windows)
 * Measurements logged to console or optionally to CSV file
+  * hint, you can manually edit configuration file and add:
+`csv.log.file = /path/to/file.csv`
+`csv.log.enabled = true`
 * Suitable for embedded devices like Raspberry Pi or measurements w/o UI necessity
 
