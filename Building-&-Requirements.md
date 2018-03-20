@@ -5,7 +5,7 @@
 #### Android:
 - Android Studio 3.0 (Android Plugin for Gradle 3.0.0+)
 - Build tools and SDK 27+
-
+- `ANDROID_HOME` environmental variable or `sdk.dir` in `local.properties` within the project root pointing to SDK directory
 #### iOS:
 - XCode 9+
 
